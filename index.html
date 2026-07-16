@@ -114,7 +114,12 @@
           </p>
         </div>
 
-        <form id="quoteForm" class="quote-form">
+        <form
+          id="quoteForm"
+          class="quote-form"
+          action="https://formspree.io/f/xvzezbyr"
+          method="POST"
+        >
           <label>
             Name
             <input name="name" type="text" autocomplete="name" required />
@@ -135,6 +140,7 @@
             Job Details
             <textarea name="message" rows="5" required></textarea>
           </label>
+          <input type="hidden" name="_subject" value="New Digiplus Electrical quote request" />
           <button class="button primary" type="submit">Send Quote Request</button>
           <p class="form-note" id="formNote" role="status"></p>
         </form>
