@@ -134,7 +134,7 @@ a {
 .eyebrow {
   margin: 0 0 14px;
   color: var(--orange);
-  font-size: 1.08rem;
+  font-size: 1.28rem;
   font-weight: 900;
   letter-spacing: 0;
   text-transform: uppercase;
@@ -206,7 +206,7 @@ h1 {
 .contact-map h2 {
   margin: 0;
   color: var(--navy);
-  font-size: clamp(2rem, 4vw, 4.2rem);
+  font-size: clamp(1.7rem, 3.1vw, 3.35rem);
   line-height: 1.05;
   letter-spacing: 0;
 }
