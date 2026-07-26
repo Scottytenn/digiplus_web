@@ -148,11 +148,11 @@ p {
 }
 
 h1 {
-  max-width: 560px;
+  max-width: 520px;
   margin: 0;
   color: var(--navy);
-  font-size: clamp(3rem, 5.2vw, 5.25rem);
-  line-height: 1.02;
+  font-size: clamp(2.55rem, 4.35vw, 4.35rem);
+  line-height: 1.08;
   letter-spacing: 0;
 }
 
@@ -481,6 +481,12 @@ textarea:focus {
 
   .brand img {
     width: 185px;
+  }
+
+  h1 {
+    max-width: 310px;
+    font-size: 2.25rem;
+    line-height: 1.08;
   }
 
   .quote-form,
